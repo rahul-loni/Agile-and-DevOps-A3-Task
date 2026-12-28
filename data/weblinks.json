@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Google",
+    "url": "https://www.google.com",
+    "description": "Search engine",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "title": "MDN",
+    "url": "https://developer.mozilla.org",
+    "description": "Web developer docs",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "title": "University of Sunderland",
+    "url": "https://www.sunderland.ac.uk",
+    "description": "University website",
+    "rating": 4
+  },
+  {
+    "id": 4,
+    "title": "GitHub",
+    "url": "https://github.com",
+    "description": "Code hosting",
+    "rating": 4
+  },
+  {
+    "id": 5,
+    "title": "YouTube",
+    "url": "https://www.youtube.com",
+    "description": "",
+    "rating": 4
+  }
+]
